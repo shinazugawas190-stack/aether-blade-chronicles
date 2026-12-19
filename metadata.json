@@ -1,0 +1,6 @@
+{
+  "name": "Aether Blade: Chronicles",
+  "description": "Pixel-art anime action RPG engine featuring frame-data combat, articulated procedural rigs, multi-phase boss AI, poise breaks, elemental reactions, and Web Audio synthesis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
